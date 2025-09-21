@@ -1,0 +1,68 @@
+/* Contact form styles */
+
+form label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #ff960b;
+}
+
+form input[type="text"],
+form input[type="email"],
+form textarea {
+  width: 100%;
+  padding: 14px 18px;
+  margin-bottom: 18px;
+  border: none;
+  border-radius: 10px;
+  background: #222439;
+  color: #fff;
+  font-size: 16px;
+  box-sizing: border-box;
+  font-family: 'poppins', sans-serif;
+}
+
+form input[type="text"]::placeholder,
+form input[type="email"]::placeholder,
+form textarea::placeholder {
+  color: #aaa;
+}
+
+form textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+form button.btn {
+  background-color: #ff960b;
+  border: none;
+  border-radius: 30px;
+  padding: 15px 36px;
+  font-size: 16px;
+  font-weight: 700;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-family: 'poppins', sans-serif;
+}
+
+form button.btn:hover {
+  background-color: #e67e00;
+}
+
+#form-response {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+a#email-link {
+  color: #00bcd4;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+a#email-link:hover {
+  color: #ffd700;
+  text-decoration: underline;
+}

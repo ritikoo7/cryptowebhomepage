@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact - Olaf Cryptocurrency</title>
+  <link rel="stylesheet" href="contact.css" />
+  <link rel="icon" href="images/cryptocurrency.png" type="image/png" />
+</head>
+<body>
+ 
+
+  <div class="privacy-container">
+    <h1>Contact Us</h1>
+    <p>We would love to hear from you! Please reach out with any questions or feedback.</p>
+
+    <h2>Get in Touch</h2>
+    <p>
+      Email us directly at:
+      <a href="mailto:support@olafcrypto.com" id="email-link">support@olafcrypto.com</a>
+    </p>
+
+    <h2>Or Use The Contact Form</h2>
+    <form id="contact-form">
+      <label for="name">Name</label><br />
+      <input type="text" id="name" name="name" placeholder="Your full name" required /><br /><br />
+
+      <label for="email">Email</label><br />
+      <input type="email" id="email" name="email" placeholder="Your email address" required /><br /><br />
+
+      <label for="message">Message</label><br />
+      <textarea id="message" name="message" rows="5" placeholder="Write your message here" required></textarea><br /><br />
+
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+    <p id="form-response" style="margin-top:20px;"></p>
+  </div>
+
+  <div class="privacy-footer">
+    &copy; 2025 Olaf Cryptocurrency. All rights reserved.
+  </div>
+
+  <script>
+    document.getElementById("contact-form").addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      const name = this.name.value.trim();
+      const email = this.email.value.trim();
+      const message = this.message.value.trim();
+      const response = document.getElementById("form-response");
+
+      if (!name || !email || !message) {
+        response.style.color = "red";
+        response.textContent = "Please fill in all fields.";
+        return;
+      }
+
+      // For demo: just show a success message (no backend)
+      response.style.color = "green";
+      response.textContent = "Thank you, " + name + "! Your message has been sent.";
+
+      this.reset();
+    });
+  </script>
+</body>
+</html>
